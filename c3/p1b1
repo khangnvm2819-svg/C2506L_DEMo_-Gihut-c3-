@@ -1,0 +1,18 @@
+#include <stdio.h>
+
+int main() {
+    int a;
+    int *p;
+    
+    printf("Nhap gia tri cho a: ");
+    scanf("%d", &a);
+
+    p = &a;
+
+    printf("\nGia tri cua a: %d", a);
+    printf("\nDia chi cua a: %p", &a);
+    printf("\nGia tri ma con tro p tro toi: %d", *p);
+    printf("\nDia chi cua p: %p", &p);
+
+    return 0;
+}

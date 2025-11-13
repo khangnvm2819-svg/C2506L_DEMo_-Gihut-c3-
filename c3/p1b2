@@ -1,0 +1,12 @@
+#include <stdio.h>
+
+int main() {
+    int a = 10;
+    int *p = &a;
+
+    printf("Gia tri ban dau cua a: %d\n", a);
+    *p = 25;
+    printf("Gia tri cua a sau khi thay doi qua con tro: %d\n", a);
+
+    return 0;
+}

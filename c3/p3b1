@@ -1,0 +1,10 @@
+#include <stdio.h>
+
+int main() {
+    char str[100];
+    printf("Nhap chuoi: ");
+    fgets(str, sizeof(str), stdin);  // fgets an toàn hơn gets
+
+    printf("Chuoi vua nhap: %s", str);
+    return 0;
+}

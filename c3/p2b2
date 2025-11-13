@@ -1,0 +1,21 @@
+#include <stdio.h>
+
+int main() {
+    int n, i, tong = 0, chan = 0, le = 0;
+    printf("Nhap so phan tu: ");
+    scanf("%d", &n);
+    int a[n];
+
+    for (i = 0; i < n; i++) {
+        printf("a[%d] = ", i);
+        scanf("%d", &a[i]);
+        tong += a[i];
+        if (a[i] % 2 == 0) chan++;
+        else le++;
+    }
+
+    printf("Tong = %d\n", tong);
+    printf("Trung binh cong = %.2f\n", (float)tong / n);
+    printf("So chan = %d, so le = %d\n", chan, le);
+    return 0;
+}

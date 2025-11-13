@@ -1,0 +1,17 @@
+#include <stdio.h>
+
+int main() {
+    int a, b, temp;
+    int *p1 = &a, *p2 = &b;
+
+    printf("Nhap a, b: ");
+    scanf("%d%d", &a, &b);
+
+    temp = *p1;
+    *p1 = *p2;
+    *p2 = temp;
+
+    printf("Sau khi hoan doi:\na = %d\nb = %d\n", a, b);
+
+    return 0;
+}

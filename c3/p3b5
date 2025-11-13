@@ -1,0 +1,38 @@
+#include <stdio.h>
+#include <string.h>
+#include <ctype.h>
+
+void chuanHoa(char str[]) {
+    char *token;
+    char result[200] = "";
+
+    token = strtok(str, " ");
+    while (token != NULL) {
+        // Xóa khoảng trắng thừa
+        while (*token == ' ') token++;
+
+        // Viết hoa chữ đầu, còn lại thường
+        token[0] = toupper(token[0]);
+        for (int i = 1; token[i]; i++)
+            token[i] = tolower(token[i]);
+
+        strcat(result, token);
+        strcat(result, " ");
+        token = strtok(NULL, " ");
+    }
+
+    // Xóa khoảng trắng dư cuối
+    result[strlen(result) - 1] = '\0';
+    strcpy(str, result);
+}
+
+int main() {
+    char name[200];
+    printf("Nhap ho ten: ");
+    fgets(name, sizeof(name), stdin);
+    name[strcspn(name, "\n")] = 0;
+
+    chuanHoa(name);
+    printf("Ho ten sau khi chuan hoa: %s\n", name);
+    return 0;
+}
